@@ -67,6 +67,8 @@ git pull origin <nome-da-branch>
 - GitHub Pages para hospedagem de sites
 - Wiki e documentação
 
+O GitHub revolucionou a forma como desenvolvedores colaboram em projetos de software. Fundado em 2008 e adquirido pela Microsoft em 2018, tornou-se a maior plataforma de desenvolvimento colaborativo do mundo, hospedando milhões de repositórios e conectando desenvolvedores globalmente. Além de ser uma ferramenta técnica, o GitHub funciona como uma rede social para programadores, onde é possível seguir outros desenvolvedores, contribuir com projetos open source, e construir um portfólio profissional através dos repositórios públicos. A plataforma também oferece recursos empresariais robustos, incluindo integração com ferramentas de DevOps, análise de código, e recursos de segurança avançados, tornando-se essencial tanto para projetos pessoais quanto para organizações de grande porte.
+
 ### Funcionalidades Principais
 
 #### 1. **Repositórios**
